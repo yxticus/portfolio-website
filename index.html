@@ -1,95 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leo Ongera | Data Science Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #0d1117;
-            color: #c9d1d9;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leo Ongera | Data Science Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
+    }
 
-        header {
-            text-align: center;
-            padding: 50px 20px;
-        }
+    header {
+      background: #161b22;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 1px solid #30363d;
+    }
 
-        h1 {
-            font-size: 40px;
-            margin-bottom: 10px;
-        }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
 
-        p {
-            color: #8b949e;
-        }
+    header p {
+      margin-top: 10px;
+      color: #8b949e;
+      font-size: 1.1rem;
+    }
 
-        .projects {
-            max-width: 900px;
-            margin: auto;
-            padding: 20px;
-        }
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
 
-        .project {
-            background: #161b22;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-        }
+    h2 {
+      border-bottom: 2px solid #30363d;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
 
-        a {
-            color: #58a6ff;
-            text-decoration: none;
-        }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
 
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    .project-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+      color: #58a6ff;
+    }
+
+    .project-card p {
+      color: #c9d1d9;
+      font-size: 0.95rem;
+    }
+
+    .project-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #8b949e;
+      border-top: 1px solid #30363d;
+      margin-top: 40px;
+    }
+  </style>
 </head>
-
 <body>
-
-<header>
+  <header>
     <h1>Leo Ongera</h1>
-    <p>Data Science Student | Python • SQL • Machine Learning</p>
-</header>
+    <p>Data Science Student | Python | SQL | Machine Learning | Data Analysis</p>
+  </header>
 
-<section class="projects">
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am a Data Science student at The College of Wooster interested in analytics,
+      machine learning, and building real-world data projects. This portfolio highlights
+      projects in business analysis, customer analytics, dashboards, SQL, and predictive modeling.
+    </p>
+  </section>
 
-    <div class="project">
-        <h2>NYC Data Analysis</h2>
-        <p>Analyzed real-world NYC trip data to explore relationships between distance and fare using Python and visualization techniques.</p>
-        <a href="#">View Project</a>
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>NYC Airbnb Data Analysis</h3>
+        <p>Analyzed Airbnb listing data to identify pricing trends and key factors affecting listings.</p>
+        <a href="https://github.com/Leoongera/nyc-airbnb-data-analysis" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>User Engagement A/B Testing</h3>
+        <p>Simulated user engagement data and used A/B testing concepts to compare product performance.</p>
+        <a href="https://github.com/Leoongera/user-engagement-ab-testing" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Customer Churn Analysis</h3>
+        <p>Explored churn-related behavior patterns and built a simple baseline model for churn prediction.</p>
+        <a href="https://github.com/Leoongera/customer-churn-analysis" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>House Price Prediction</h3>
+        <p>Built a regression model to analyze housing features and predict property prices.</p>
+        <a href="https://github.com/Leoongera/house-price-prediction" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>SQL Data Analysis</h3>
+        <p>Used SQL and Python to answer business questions, analyze revenue, and visualize key metrics.</p>
+        <a href="https://github.com/Leoongera/sql-data-analysis" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Sales Performance Analysis</h3>
+        <p>Analyzed sales data to uncover revenue trends by region and product category.</p>
+        <a href="https://github.com/Leoongera/sales-performance-analysis" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Customer Segmentation Clustering</h3>
+        <p>Applied K-Means clustering to group customers by income and spending behavior.</p>
+        <a href="https://github.com/Leoongera/customer-segmentation-clustering" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Data Dashboard Streamlit</h3>
+        <p>Built an interactive dashboard with Streamlit to visualize business metrics and insights.</p>
+        <a href="https://github.com/Leoongera/data-dashboard-streamlit" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>E-commerce Sales Analysis</h3>
+        <p>Analyzed real-world e-commerce transaction data to uncover revenue drivers and customer behavior.</p>
+        <a href="https://github.com/Leoongera/ecommerce-sales-analysis" target="_blank">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Customer Churn Prediction</h3>
+        <p>Built a machine learning model to predict churn and identify at-risk customers.</p>
+        <a href="https://github.com/Leoongera/customer-churn-prediction" target="_blank">View Project</a>
+      </div>
+
     </div>
+  </section>
 
-    <div class="project">
-        <h2>A/B Testing Analysis</h2>
-        <p>Simulated an A/B test to compare user engagement and determine statistically significant improvements using hypothesis testing.</p>
-        <a href="#">View Project</a>
-    </div>
-
-    <div class="project">
-        <h2>Customer Churn Analysis</h2>
-        <p>Identified churn patterns and built a simple predictive model to understand customer retention drivers.</p>
-        <a href="#">View Project</a>
-    </div>
-
-    <div class="project">
-        <h2>House Price Prediction</h2>
-        <p>Built a regression model to predict housing prices and analyzed feature importance using real-world data.</p>
-        <a href="#">View Project</a>
-    </div>
-
-    <div class="project">
-        <h2>SQL Data Analysis</h2>
-        <p>Used SQL and Python to analyze business data, extract insights, and visualize key performance metrics.</p>
-        <a href="#">View Project</a>
-    </div>
-
-</section>
-
+  <footer>
+    <p>© 2026 Leo Ongera | Data Science Portfolio</p>
+  </footer>
 </body>
 </html>
